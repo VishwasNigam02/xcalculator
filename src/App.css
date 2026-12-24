@@ -1,0 +1,30 @@
+.calculator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.calculator input {
+  margin-top: 12px;
+}
+
+.result {
+  margin-top: 10px;
+  color: #6b6b6b;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.buttons button {
+  height: 60px;
+  border-radius: 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
